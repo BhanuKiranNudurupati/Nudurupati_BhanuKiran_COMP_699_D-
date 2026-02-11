@@ -1,1 +1,40 @@
+System Request Template
+System Request:	Smart Sticky Notes
+Project Sponsor:	Bhanu Kiran Nudurupati
+Business Need:	Individuals manage daily responsibilities using sticky notes, notebooks, and digital reminders. However, these task lists are static. They do not automatically adjust when deadlines approach or when priorities change. As a result, important tasks may be overlooked while low-impact tasks consume attention.
+The business need is to design a Smart Sticky Notes system that dynamically prioritizes and de-prioritizes tasks using predefined business rules. The notes are user-entered tasks. The system applies structured business logic based on attributes such as deadline proximity, task category, and user-defined priority levels.
+For a realistic demonstration in class, the dataset will consist of task entries created by users within the system. These entries simulate real-world scenarios such as assignments, meetings, bill payments, project milestones, and personal errands. The system will use this dataset to demonstrate how tasks are automatically sorted and reprioritized.
+The application will be developed using HTML, Bootstrap, CSS, JavaScript, and JSON for data handling and storage. This ensures a functional front-end demonstration with structured logic implementation.
+Business Requirements:	User interface for creating and managing sticky notes
+•	Task fields including:
+•	Task description
+•	Due date
+•	Category (e.g., Work, Academic, Personal, Urgent)
+•	User-defined priority level
+Business rule–based prioritization logic such as:
+•	Automatic elevation of priority as deadline approaches
+•	Category-based weighting
+•	Aging factor for incomplete tasks
+Visual differentiation of:
+•	High priority
+•	Medium priority
+•	Low priority
+Manual override option for users
+Persistent task storage using JSON
+Responsive interface built with Bootstrap
+Business Value:	The Smart Sticky Notes system improves productivity by introducing structured prioritization to everyday task management.
+Expected benefits include:
+•	Better visibility of urgent responsibilities
+•	Reduced manual effort in reorganizing task lists
+•	Improved time allocation
+•	Enhanced clarity in daily planning
+•	Practical demonstration of business rule implementation in a web-based system
+The system supports decision-making without removing human control.
+Special Issues or Constraints:		Prioritization rules must remain transparent and easy to understand
+	Incorrect rule configuration may misrepresent urgency
+	User data must remain secure
+	Simplicity and usability are critical for adoption
+	The demonstration relies on user-generated task data within the system
+
+
 
